@@ -1,0 +1,17 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local test output from running main.py by hand
+/output/
+entry.txt
+
+# Virtual environments (not used by this entry, ignored just in case)
+.venv/
+venv/
+
+# Editor and OS leftovers
+.DS_Store
+*.swp
+*~
